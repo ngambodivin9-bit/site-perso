@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Me contacter</title>
+</head>
+<body>
+   <h1>Me contacter</h1>
+   <p>Brazzaville, République du Congo</p>
+   <p>Téléphone: <a href="tel:+242064362892">064362892</a></p>
+   <P>Couriel : <a href="mailto:ngambodivin9@gmail.com">ngambodivin9@gmail.com</a></P>
+   <p><a href="index.html">← Retour à l’accueil</a></p>
+<h2>Écrivez-moi</h2>
+<form action="mailto:ngambodivin9@gmail.com" method="post" enctype="text/plain">
+    <label for="nom">votre nom</label>
+    <input type="nom" name="nom" type="text" required>
+
+    <label for="Couriel">votre Couriel</label>
+    <input type="couriel" name="couriel" type="email" required>
+
+    <label for="objet">Objet</label>
+    <select name="objet" id="objet">
+        <option value="Proposition de stage">proposition de stage</option>
+        <option value="Projet Web">projet web</option>
+        <option value="Autre">Autre</option>
+    </select>
+
+    <label for="message">Votre message</label>
+    <textarea name="message" id="message" rows="5" maxlength="500" required></textarea>
+
+    <label><input type="checkbox" name="copie"> Recevoir une copie</label>
+
+    <button type="submit">Envoyer</button>
+</form>
+<p><a href="index.html">← Retour à l’accueil</a></p>
+</body>
+</html>
